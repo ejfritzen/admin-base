@@ -1,5 +1,9 @@
 # Admin Base
 
+## Por publicar
+
+- Fuso padrão `America/Sao_Paulo` (`TIME_ZONE` no `.env`).
+
 ## 1.0.0 - 2026-12-24
 
 - Laravel 13, laravel-admin, Passport, PostgreSQL e Docker (PHP 8.3).
